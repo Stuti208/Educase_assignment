@@ -1,0 +1,356 @@
+.phone-frame {
+  width: 390px;
+  min-height: 100vh;
+  background: #ffffff;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ── Welcome ── */
+.welcome-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px 24px 48px;
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+.welcome-content h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1c1c1e;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.welcome-content p {
+  font-size: 15px;
+  color: #7c8589;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.buttons-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ── Login ── */
+.login-page {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 24px 48px;
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+.login-page h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1c1c1e;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  color: #7c8589;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* ── Create Account ── */
+.create-page {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 24px 0;
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+.create-page h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1c1c1e;
+  line-height: 1.25;
+  margin-bottom: 28px;
+}
+
+.create-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-fields {
+  flex: 1;
+}
+
+.create-bottom {
+  padding: 24px 0 48px;
+}
+
+/* ── Account Settings ── */
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+.settings-topbar {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1c1c1e;
+  padding: 20px 24px 16px;
+  background: #ffffff;
+}
+
+.settings-card {
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.settings-profile {
+  padding: 20px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-edit {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  background: #6c25ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.avatar-edit svg {
+  width: 12px;
+  height: 12px;
+  fill: white;
+}
+
+.profile-details {
+   margin-bottom: 25px;
+   margin-left: 5px;
+}
+
+.profile-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1c1c1e;
+  margin-bottom: 2px;
+}
+
+.profile-email {
+  font-size: 15px;
+  color: #1c1c1e;
+}
+
+.settings-divider {
+  border: none;
+  border-top: 1.5px dashed #d1d1d6;
+}
+
+.settings-bio {
+  padding: 1px 20px 20px;
+  font-size: 14px;
+  color: #3f4041;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  width: 100%;
+  padding: 16px;
+  background: #6c25ff;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.1px;
+}
+
+.btn-primary:hover {
+  background: #5a1de0;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 16px;
+  background: #cbc8d4;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.1px;
+}
+
+.btn-secondary:hover {
+  background: #b5b1bf;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 16px;
+  background: #b0adb8;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: not-allowed;
+  letter-spacing: 0.1px;
+  transition: background 0.2s;
+}
+
+.btn-login.active {
+  background: #6c25ff;
+  cursor: pointer;
+}
+
+.btn-login.active:hover {
+  background: #5a1de0;
+}
+
+/* ── Floating Label Input ── */
+.input-field {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-field label {
+  position: absolute;
+  top: -9px;
+  left: 10px;
+  background: #f7f8fa;
+  padding: 0 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6c25ff;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 13px 12px 11px;
+  border: 1px solid #d1d1d6;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #1c1c1e;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-field input:focus {
+  border-color: #6c25ff;
+}
+
+.input-field input::placeholder {
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+/* ── Radio Group ── */
+.radio-group {
+  margin-bottom: 24px;
+}
+
+.radio-question {
+  font-size: 13px;
+  color: #1c1c1e;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.radio-options {
+  display: flex;
+  gap: 24px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #1c1c1e;
+}
+
+.radio-option input[type='radio'] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #6c25ff;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.radio-option input[type='radio']:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  background: #6c25ff;
+  border-radius: 50%;
+}
+
+/* ── Validation ── */
+.required-star {
+  color: #e53e3e;
+  margin-left: 1px;
+}
+
+.field-error-msg {
+  font-size: 12px;
+  color: #e53e3e;
+  margin-top: 5px;
+  display: block;
+}
+
+.input-field.has-error input {
+  border-color: #e53e3e;
+}
+
+.input-field.has-error label {
+  color: #e53e3e;
+}
